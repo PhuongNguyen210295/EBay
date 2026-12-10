@@ -1,0 +1,76 @@
+{
+  "_comment": "Copy to config.json and replace every value marked REVIEW with your real numbers.",
+  "marketplace": "EBAY_US",
+  "buyer_zip": "",
+  "min_margin": 0.05,
+  "min_profit": 5.0,
+  "comp_percentile": 25,
+  "min_comps": 10,
+  "suspicious_discount": 0.5,
+  "max_calls_per_run": 500,
+  "include_auctions": true,
+  "auction_hours": 24,
+  "condition_ids": [
+    1000
+  ],
+  "costs": {
+    "_REVIEW": "Set these to YOUR numbers. Tax rates are fractions (0.07 = 7%).",
+    "buyer_sales_tax_rate": 0.0,
+    "purchase_sales_tax_rate": 0.0,
+    "outbound_shipping_cost": 0.0,
+    "packaging_cost": 0.0,
+    "promoted_listing_rate": 0.0,
+    "insertion_fee": 0.0,
+    "fvf_rate_override": null
+  },
+  "seller_filters": {
+    "min_feedback_percentage": 98.0,
+    "min_feedback_score": 50
+  },
+  "exclude_title_words": [
+    "for parts",
+    "not working",
+    "broken",
+    "cracked",
+    "damaged",
+    "as is",
+    "as-is",
+    "read description",
+    "box only",
+    "empty box",
+    "case only",
+    "cover only",
+    "manual only",
+    "replacement",
+    "lot of",
+    "bundle",
+    "repair",
+    "locked",
+    "bad esn",
+    "icloud"
+  ],
+  "trending": {
+    "_comment": "Category names are resolved to eBay IDs via the Taxonomy API. BEST_SELLING needs the buy.marketing scope.",
+    "best_selling_categories": [
+      "Video Game Consoles",
+      "Headphones",
+      "Tablets & eBook Readers"
+    ],
+    "best_selling_limit": 10
+  },
+  "watchlist": [],
+  "_watchlist_example": [
+    {
+      "q": "exact model name, e.g. brand + model + capacity",
+      "price_min": 50,
+      "price_max": 600
+    },
+    {
+      "epid": "eBay catalog product ID",
+      "condition_ids": [
+        1000,
+        1500
+      ]
+    }
+  ]
+}
